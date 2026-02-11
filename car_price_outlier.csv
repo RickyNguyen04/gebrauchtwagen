@@ -1,0 +1,109 @@
+Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Kilometers,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,Price Category,Turbo,Kilometer Category,Price_outlier,Kilometers_outlier,Levy_outlier
+194438,0,MERCEDES-BENZ,G 350,2013,Jeep,Yes,Diesel,3.0,94000,6.0,Automatic,4x4,04-May,Left wheel,Black,6,6-stellig,1,5-stellig,-1,1,1
+627220,0,MERCEDES-BENZ,G 65 AMG 63AMG,2020,Jeep,Yes,Petrol,6.3,0,8.0,Tiptronic,4x4,04-May,Left wheel,Black,12,6-stellig,1,1-stellig,-1,1,1
+219527,0,BENTLEY,Continental GT,2012,Coupe,Yes,Petrol,4.0,55500,8.0,Tiptronic,4x4,02-Mar,Left wheel,Black,0,6-stellig,1,5-stellig,-1,1,1
+308906,1694,PORSCHE,911,2016,Coupe,Yes,Petrol,4.0,8690,6.0,Automatic,Rear,02-Mar,Left wheel,Black,12,6-stellig,0,4-stellig,-1,1,1
+254024,1292,MERCEDES-BENZ,GLE 400 A M G,2016,Jeep,Yes,Petrol,3.0,73000,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12,6-stellig,1,5-stellig,-1,1,1
+228935,0,MERCEDES-BENZ,GLE 63 AMG,2018,Jeep,Yes,Petrol,5.5,23000,8.0,Tiptronic,4x4,04-May,Left wheel,Black,16,6-stellig,1,5-stellig,-1,1,1
+216391,0,MERCEDES-BENZ,G 65 AMG G63 AMG,2013,Jeep,Yes,Petrol,5.5,54000,8.0,Tiptronic,4x4,04-May,Left wheel,Black,12,6-stellig,1,5-stellig,-1,1,1
+288521,2269,BMW,M5 Машина в максимально,2018,Sedan,Yes,Petrol,4.4,13500,8.0,Tiptronic,4x4,04-May,Left wheel,Black,0,6-stellig,0,5-stellig,-1,1,1
+872946,2067,LAMBORGHINI,Urus,2019,Universal,Yes,Petrol,4.0,2531,8.0,Tiptronic,4x4,04-May,Left wheel,Black,0,6-stellig,0,4-stellig,-1,1,1
+297930,0,MERCEDES-BENZ,AMG GT S,2015,Coupe,Yes,Petrol,4.0,20000,8.0,Tiptronic,Rear,02-Mar,Left wheel,White,16,6-stellig,1,5-stellig,-1,1,1
+260296,0,LEXUS,LX 570,2018,Jeep,Yes,Petrol,5.7,17700,8.0,Tiptronic,4x4,04-May,Left wheel,Black,10,6-stellig,1,5-stellig,-1,1,1
+193184,0,MERCEDES-BENZ,"GLE 400 Coupe, AMG Kit",2018,Jeep,Yes,Petrol,3.0,20000,6.0,Automatic,4x4,04-May,Left wheel,Silver,12,6-stellig,1,5-stellig,-1,1,1
+297930,0,LAND ROVER,Range Rover Vogue,2019,Jeep,Yes,Diesel,3.0,4500,8.0,Tiptronic,4x4,04-May,Left wheel,Black,12,6-stellig,1,4-stellig,-1,1,1
+250574,1481,MERCEDES-BENZ,GLE 400,2017,Jeep,Yes,Petrol,3.0,81600,6.0,Tiptronic,4x4,04-May,Left wheel,Black,12,6-stellig,1,5-stellig,-1,1,1
+26307500,0,OPEL,Combo,1999,Goods wagon,No,Diesel,1.7,99999,4.0,Manual,Front,02-Mar,Left wheel,Blue,0,8-stellig,0,5-stellig,-1,1,1
+Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Kilometers,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,Price Category,Turbo,Kilometer Category,Price_outlier,Kilometers_outlier,Levy_outlier
+4300,0,MERCEDES-BENZ,208,1985,Universal,No,Diesel,2.5,1111111,4.0,Manual,Rear,04-May,Left wheel,Black,1,4-stellig,0,7-stellig,1,-1,1
+15994,777,TOYOTA,Camry,2014,Sedan,No,Petrol,2.5,1440000,4.0,Automatic,Front,04-May,Left wheel,Silver,0,5-stellig,0,7-stellig,1,-1,1
+2700,0,OPEL,Vectra,1997,Sedan,No,CNG,1.6,777777777,4.0,Automatic,Front,04-May,Left wheel,Beige,2,4-stellig,0,,1,-1,1
+13485,0,BMW,525,2003,Sedan,Yes,Petrol,2.5,7777787,6.0,Manual,Rear,04-May,Left wheel,Silver,10,5-stellig,0,7-stellig,1,-1,1
+9095,0,BMW,328,2002,Sedan,No,Petrol,2.8,55556665,6.0,Manual,Rear,04-May,Left wheel,Silver,6,4-stellig,0,8-stellig,1,-1,1
+6272,0,MERCEDES-BENZ,230,1996,Sedan,No,CNG,2.3,4000000,6.0,Automatic,Rear,04-May,Left wheel,Green,4,4-stellig,0,7-stellig,1,-1,1
+7213,0,MERCEDES-BENZ,C 180,1997,Sedan,No,Petrol,1.8,11111111,4.0,Manual,Rear,04-May,Left wheel,Silver,2,4-stellig,0,8-stellig,1,-1,1
+6899,0,VOLKSWAGEN,Golf,1999,Sedan,No,Petrol,1.6,2147483647,4.0,Manual,Front,04-May,Left wheel,Black,4,4-stellig,0,,1,-1,1
+15681,0,BMW,X5,2005,Jeep,Yes,Petrol,4.4,7789999,6.0,Automatic,Rear,04-May,Left wheel,Brown,0,5-stellig,0,7-stellig,1,-1,1
+3000,0,VOLKSWAGEN,Jetta,1995,Sedan,No,CNG,1.8,1101001,4.0,Manual,Front,04-May,Left wheel,White,1,4-stellig,0,7-stellig,1,-1,1
+9408,0,FORD,Transit,1998,Microbus,No,Diesel,2.5,2222222,4.0,Manual,Rear,04-May,Left wheel,White,2,4-stellig,1,7-stellig,1,-1,1
+13172,0,HONDA,Civic,2008,Sedan,No,Hybrid,1.3,2432000,4.0,Variator,Front,04-May,Left wheel,Grey,4,5-stellig,0,7-stellig,1,-1,1
+4077,0,BMW,520,1995,Sedan,No,Petrol,2.0,1111111,6.0,Manual,Rear,04-May,Left wheel,Black,2,4-stellig,0,7-stellig,1,-1,1
+3000,0,UAZ,31514,1991,Coupe,No,Petrol,1.8,12648846,4.0,Manual,4x4,02-Mar,Left wheel,Green,0,4-stellig,0,8-stellig,1,-1,1
+12544,0,NISSAN,X-Terra,2004,Jeep,No,CNG,3.3,999999999,6.0,Tiptronic,4x4,04-May,Left wheel,Black,8,5-stellig,0,,1,-1,1
+27598,0,TOYOTA,4Runner,2007,Jeep,Yes,Petrol,4.7,2200000,8.0,Automatic,4x4,>5,Left wheel,Black,6,5-stellig,0,7-stellig,1,-1,1
+19757,0,TOYOTA,Prius,2012,Sedan,No,Hybrid,1.8,1360000,4.0,Automatic,Front,04-May,Left wheel,Silver,10,5-stellig,0,7-stellig,1,-1,1
+5959,0,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,1.8,2147483647,4.0,Manual,Rear,04-May,Left wheel,Blue,5,4-stellig,0,,1,-1,1
+15053,0,MERCEDES-BENZ,Sprinter,1998,Microbus,No,Diesel,3.5,7563145,4.0,Manual,Rear,04-May,Left wheel,Yellow,2,5-stellig,0,7-stellig,1,-1,1
+6272,0,MERCEDES-BENZ,Vito,1999,Minivan,No,Diesel,2.3,5555551,4.0,Manual,Front,02-Mar,Left wheel,White,1,4-stellig,0,7-stellig,1,-1,1
+4800,0,OPEL,Corsa,1999,Sedan,No,Petrol,1.2,1234567899,4.0,Manual,Front,04-May,Left wheel,Silver,2,4-stellig,0,,1,-1,1
+7213,1437,OPEL,Astra,2004,Goods wagon,No,Diesel,1.7,1800000,4.0,Manual,Front,04-May,Left wheel,Silver,6,4-stellig,1,7-stellig,1,-1,1
+13172,0,FORD,Transit,2006,Microbus,No,Diesel,2.2,1500000,5.0,Manual,Front,02-Mar,Left wheel,White,8,5-stellig,1,7-stellig,1,-1,1
+40,0,HONDA,FIT,2006,Hatchback,Yes,Petrol,1.3,11111111,4.0,Variator,Front,04-May,Right-hand drive,White,4,2-stellig,0,8-stellig,1,-1,1
+941,0,MOSKVICH,2140,1985,Sedan,No,Petrol,1.5,20000000,4.0,Manual,Rear,04-May,Left wheel,Red,0,3-stellig,0,8-stellig,1,-1,1
+5018,0,MITSUBISHI,Colt,2002,Sedan,No,Petrol,1.5,18065445,4.0,Tiptronic,Front,04-May,Right-hand drive,Black,5,4-stellig,0,8-stellig,1,-1,1
+5500,0,FORD,Transit,1991,Microbus,No,Diesel,2.5,11111111,4.0,Manual,Rear,02-Mar,Left wheel,White,0,4-stellig,0,8-stellig,1,-1,1
+4234,0,VOLKSWAGEN,Passat,2004,Sedan,Yes,Petrol,1.8,2500000,4.0,Manual,Front,04-May,Left wheel,Black,8,4-stellig,1,7-stellig,1,-1,1
+5959,2004,MERCEDES-BENZ,240,1998,Sedan,No,Petrol,2.4,1700000,6.0,Automatic,Rear,04-May,Left wheel,Silver,6,4-stellig,0,7-stellig,1,-1,1
+1568,0,TOYOTA,VOXY,2003,Minivan,No,Petrol,2.0,6768388,4.0,Automatic,Front,>5,Left wheel,Silver,4,4-stellig,1,7-stellig,1,-1,1
+50,0,TOYOTA,Prius,2011,Hatchback,No,Hybrid,1.8,1111111111,4.0,Automatic,Front,04-May,Left wheel,White,6,2-stellig,0,,1,-1,1
+8467,0,SUBARU,Legacy,2004,Sedan,Yes,Petrol,2.0,20000000,4.0,Tiptronic,4x4,04-May,Right-hand drive,Black,3,4-stellig,0,8-stellig,1,-1,1
+13485,0,DODGE,Caliber,2010,Hatchback,Yes,Petrol,2.0,1100000,4.0,Automatic,Front,04-May,Left wheel,Black,6,5-stellig,0,7-stellig,1,-1,1
+4077,0,OPEL,Astra,1995,Goods wagon,No,Petrol,1.4,1111111,4.0,Manual,Front,04-May,Left wheel,Green,2,4-stellig,0,7-stellig,1,-1,1
+19444,0,TOYOTA,Prius,2010,Hatchback,Yes,Hybrid,1.8,1888000,4.0,Variator,Front,04-May,Left wheel,White,10,5-stellig,0,7-stellig,1,-1,1
+6300,0,TOYOTA,VOXY,2003,Minivan,No,Petrol,2.0,3552100,4.0,Automatic,Front,04-May,Right-hand drive,Black,5,4-stellig,0,7-stellig,1,-1,1
+2822,0,MITSUBISHI,Colt,1997,Hatchback,No,Petrol,1.3,3250000,4.0,Manual,Front,02-Mar,Left wheel,Green,2,4-stellig,0,7-stellig,1,-1,1
+12287,1047,HYUNDAI,Elantra,2007,Sedan,Yes,Diesel,1.6,1678000,4.0,Automatic,Front,04-May,Left wheel,Silver,4,5-stellig,0,7-stellig,1,-1,1
+6476,0,NISSAN,Note,2008,Hatchback,No,CNG,1.5,999999999,4.0,Automatic,4x4,04-May,Right-hand drive,Black,0,4-stellig,0,,1,-1,1
+6272,0,MERCEDES-BENZ,C 180,1995,Sedan,No,CNG,2.0,58008888,4.0,Manual,Rear,04-May,Left wheel,Blue,2,4-stellig,0,8-stellig,1,-1,1
+11917,0,FORD,Transit,1996,Microbus,No,Diesel,2.5,5451812,6.0,Manual,Rear,04-May,Left wheel,White,2,5-stellig,0,7-stellig,1,-1,1
+3800,0,MAZDA,Protege,2001,Sedan,No,Petrol,1.6,11111111,4.0,Automatic,Front,04-May,Left wheel,White,2,4-stellig,0,8-stellig,1,-1,1
+2300,0,SUZUKI,Swift,2005,Hatchback,No,Petrol,1.3,23000000,4.0,Manual,4x4,04-May,Right-hand drive,Silver,7,4-stellig,0,8-stellig,1,-1,1
+10036,0,SUBARU,Forester,2005,Jeep,No,Petrol,2.0,2147483647,4.0,Tiptronic,4x4,04-May,Right-hand drive,White,12,5-stellig,0,,1,-1,1
+8154,0,OPEL,Zafira,2000,Universal,Yes,Petrol,1.8,1111111,4.0,Manual,Front,04-May,Left wheel,Carnelian red,4,4-stellig,0,7-stellig,1,-1,1
+17249,0,TOYOTA,Prius,2009,Sedan,Yes,Hybrid,1.8,1111111,4.0,Automatic,Front,04-May,Left wheel,White,4,5-stellig,0,7-stellig,1,-1,1
+2600,1529,OPEL,Vectra,1995,Sedan,No,CNG,1.8,999999999,4.0,Manual,Front,04-May,Left wheel,Green,4,4-stellig,0,,1,-1,1
+2200,0,UAZ,31514,1968,Jeep,Yes,CNG,2.4,2147483647,4.0,Manual,4x4,04-May,Left wheel,Black,10,4-stellig,0,,1,-1,1
+10036,0,TOYOTA,Vitz,2007,Sedan,No,Petrol,1.0,1111111,3.0,Automatic,Front,04-May,Right-hand drive,Silver,4,5-stellig,0,7-stellig,1,-1,1
+4077,0,VOLKSWAGEN,Golf,1997,Hatchback,No,CNG,1.8,999999999,4.0,Manual,Front,04-May,Left wheel,Carnelian red,0,4-stellig,0,,1,-1,1
+3500,0,OPEL,Astra,1998,Sedan,No,Petrol,1.6,2800000,1.0,Manual,Front,04-May,Left wheel,Blue,1,4-stellig,0,7-stellig,1,-1,1
+26657,0,HYUNDAI,Elantra,2016,Sedan,No,Petrol,2.0,1624000,4.0,Tiptronic,Front,04-May,Left wheel,White,12,5-stellig,0,7-stellig,1,-1,1
+17562,0,TOYOTA,Prius,2009,Hatchback,Yes,Hybrid,1.8,2005000,4.0,Variator,Front,04-May,Left wheel,White,8,5-stellig,0,7-stellig,1,-1,1
+8781,0,HONDA,Cr-v,2000,Jeep,Yes,CNG,2.0,1346320,4.0,Automatic,4x4,04-May,Left wheel,White,4,4-stellig,0,7-stellig,1,-1,1
+3,0,BMW,525,1995,Sedan,No,Petrol,2.8,2147483647,6.0,Manual,Rear,04-May,Left wheel,Black,3,1-stellig,0,,1,-1,1
+10036,0,OPEL,Meriva,2006,Universal,No,Petrol,1.6,222222222,4.0,Tiptronic,Front,04-May,Left wheel,Silver,6,5-stellig,0,,1,-1,1
+15681,0,TOYOTA,Prius,2008,Sedan,No,Petrol,2.0,2147483647,4.0,Automatic,Front,04-May,Left wheel,Blue,0,5-stellig,0,,1,-1,1
+12544,0,BMW,320,2001,Sedan,Yes,Petrol,2.2,1366363,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,8,5-stellig,0,7-stellig,1,-1,1
+8154,0,TOYOTA,Corolla,2003,Hatchback,No,Petrol,1.6,2000000,4.0,Manual,Front,04-May,Right-hand drive,Grey,4,4-stellig,0,7-stellig,1,-1,1
+6272,0,MERCEDES-BENZ,200,1998,Sedan,No,Petrol,2.0,3000000,4.0,Manual,Rear,04-May,Left wheel,Green,4,4-stellig,0,7-stellig,1,-1,1
+3800,0,OPEL,Vectra,1996,Sedan,No,Petrol,2.0,1111111,4.0,Manual,Front,04-May,Left wheel,Sky blue,2,4-stellig,0,7-stellig,1,-1,1
+14113,0,BMW,328,2007,Sedan,Yes,Petrol,3.0,999999999,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,16,5-stellig,0,,1,-1,1
+16621,585,HYUNDAI,Elantra,2013,Sedan,No,Petrol,1.8,1456394,4.0,Tiptronic,Front,04-May,Left wheel,White,8,5-stellig,0,7-stellig,1,-1,1
+2822,0,FORD,Mondeo,1996,Goods wagon,No,CNG,1.8,40000000,4.0,Manual,Front,04-May,Left wheel,Green,4,4-stellig,0,8-stellig,1,-1,1
+4234,0,MERCEDES-BENZ,E 200,2001,Sedan,Yes,CNG,2.6,1777777778,6.0,Tiptronic,Rear,04-May,Right-hand drive,Black,10,4-stellig,0,,1,-1,1
+10976,0,MERCEDES-BENZ,E 270,2002,Sedan,Yes,Diesel,2.7,111111111,6.0,Tiptronic,Rear,04-May,Left wheel,Silver,6,5-stellig,1,,1,-1,1
+3763,0,OPEL,Astra,1997,Goods wagon,No,Petrol,1.6,2000000,4.0,Manual,Front,>5,Left wheel,Red,2,4-stellig,0,7-stellig,1,-1,1
+40,0,HONDA,FIT,2007,Hatchback,Yes,Petrol,1.6,15000000,7.0,Automatic,Front,04-May,Left wheel,Sky blue,9,2-stellig,0,8-stellig,1,-1,1
+14113,0,TOYOTA,Prius,2005,Hatchback,Yes,Hybrid,1.5,2696320,4.0,Automatic,Front,04-May,Left wheel,Grey,6,5-stellig,0,7-stellig,1,-1,1
+3607,0,VOLKSWAGEN,Jetta,1999,Sedan,No,CNG,2.0,3000000,4.0,Manual,Front,04-May,Left wheel,Black,2,4-stellig,0,7-stellig,1,-1,1
+18817,1995,FORD,Transit,2003,Microbus,No,Diesel,2.4,2147483647,4.0,Manual,Front,02-Mar,Left wheel,White,2,5-stellig,1,,1,-1,1
+3763,0,MERCEDES-BENZ,C 180,1995,Sedan,No,Petrol,1.8,1111111111,5.0,Manual,Rear,04-May,Right-hand drive,Green,2,4-stellig,0,,1,-1,1
+Price,Levy,Manufacturer,Model,Prod. year,Category,Leather interior,Fuel type,Engine volume,Kilometers,Cylinders,Gear box type,Drive wheels,Doors,Wheel,Color,Airbags,Price Category,Turbo,Kilometer Category,Price_outlier,Kilometers_outlier,Levy_outlier
+11917,11714,MERCEDES-BENZ,E 500 AMG,2003,Sedan,Yes,Petrol,5.0,150000,12.0,Tiptronic,Rear,04-May,Right-hand drive,White,12,5-stellig,0,6-stellig,1,1,-1
+7840,4508,BMW,320 M,2001,Universal,No,Petrol,1.9,183000,4.0,Tiptronic,Rear,04-May,Right-hand drive,Black,6,4-stellig,0,6-stellig,1,1,-1
+10349,7058,SUBARU,Legacy,2005,Sedan,Yes,Petrol,3.0,147000,6.0,Tiptronic,4x4,04-May,Right-hand drive,Black,6,5-stellig,0,6-stellig,1,1,-1
+3150,5679,TOYOTA,Estima,1997,Minivan,No,Petrol,2.4,230000,4.0,Automatic,4x4,04-May,Right-hand drive,Silver,2,4-stellig,0,6-stellig,1,1,-1
+10036,5603,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,20.0,333686,4.0,Automatic,Front,04-May,Left wheel,Silver,4,5-stellig,0,6-stellig,1,1,-1
+14113,5332,MERCEDES-BENZ,E 300 AVANTGARDE-LTD,2007,Universal,Yes,Petrol,3.0,75000,8.0,Tiptronic,Rear,04-May,Right-hand drive,White,12,5-stellig,0,5-stellig,1,1,-1
+13172,7063,TOYOTA,Alphard,2003,Minivan,Yes,LPG,3.0,190000,6.0,Automatic,4x4,04-May,Right-hand drive,Golden,8,5-stellig,0,6-stellig,1,1,-1
+7840,5877,MERCEDES-BENZ,CLK 430,2005,Cabriolet,No,Petrol,7.3,156470,12.0,Automatic,Rear,04-May,Left wheel,Black,12,4-stellig,0,6-stellig,1,1,-1
+5645,5908,BMW,520,1999,Sedan,No,Petrol,2.5,0,6.0,Tiptronic,Rear,04-May,Right-hand drive,Silver,4,4-stellig,0,1-stellig,1,1,-1
+12544,5666,TOYOTA,Ipsum,2004,Minivan,No,Petrol,2.4,133000,4.0,Automatic,Front,04-May,Right-hand drive,White,5,5-stellig,0,6-stellig,1,1,-1
+627,4736,SUBARU,Legacy,2004,Sedan,Yes,Petrol,2.0,256000,4.0,Manual,4x4,04-May,Right-hand drive,White,6,3-stellig,0,6-stellig,1,1,-1
+7840,5679,MERCEDES-BENZ,C 240,1997,Universal,Yes,Petrol,2.4,60000,6.0,Automatic,Rear,04-May,Right-hand drive,Blue,12,4-stellig,0,5-stellig,1,1,-1
+7213,7536,MITSUBISHI,Pajero,2000,Jeep,Yes,CNG,3.2,210000,6.0,Automatic,4x4,04-May,Right-hand drive,Black,2,4-stellig,0,6-stellig,1,1,-1
+4704,4741,VOLKSWAGEN,Jetta,2001,Sedan,No,Petrol,2.0,111111,4.0,Manual,Front,04-May,Right-hand drive,Black,0,4-stellig,0,6-stellig,1,1,-1
+10349,5681,MITSUBISHI,Pajero,1996,Jeep,No,Petrol,2.4,169800,4.0,Automatic,4x4,02-Mar,Right-hand drive,Red,2,5-stellig,0,6-stellig,1,1,-1
+10036,5603,HYUNDAI,Sonata,2014,Sedan,Yes,LPG,20.0,333686,4.0,Automatic,Front,04-May,Left wheel,Silver,4,5-stellig,0,6-stellig,1,1,-1
+14740,11706,MERCEDES-BENZ,E 500 AVG,2005,Sedan,Yes,Petrol,5.0,56000,12.0,Tiptronic,Rear,04-May,Right-hand drive,Black,12,5-stellig,0,5-stellig,1,1,-1
+11917,11714,MERCEDES-BENZ,E 500,2003,Sedan,Yes,Petrol,5.0,150000,12.0,Tiptronic,Rear,04-May,Right-hand drive,White,12,5-stellig,0,6-stellig,1,1,-1
+14113,4860,MERCEDES-BENZ,CL 600,2002,Coupe,Yes,Petrol,6.0,127000,12.0,Tiptronic,Rear,02-Mar,Left wheel,Silver,12,5-stellig,0,6-stellig,1,1,-1
